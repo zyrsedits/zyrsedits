@@ -1,34 +1,35 @@
-# Hi there, I'm zyrsedits! 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi,%20I'm%20Vansh%20Lama!&fontSize=30&fontAlignY=40&animation=fadeIn" />
+
+## Hi, I'm Vansh ✨
 
 🎓 MCA student passionate about tech and innovation  
-🐍 Currently learning Python, Web Development, and APIs  
-🚀 Hackathon enthusiast, always building something cool  
-📚 Exploring Data Structures & Algorithms and open-source collaboration  
-🌐 Sharing my coding journey and projects on [LinkedIn](#) <!-- Replace # with your LinkedIn URL -->
-
-## 🛠️ Tech Stack & Skills
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-
-## 💡 What I'm Up To
-
-- 👨‍💻 Learning new technologies and frameworks
-- 🤝 Collaborating on open-source and community projects
-- 🏆 Participating in hackathons and coding competitions
-- 📝 Documenting my progress and sharing insights
-
-## 📫 Let's Connect
-
-Find me on [LinkedIn](#) <!-- Replace # with your LinkedIn URL -->
+🐍 Learning Python, Web Development, and APIs  
+🚀 Participating in hackathons and building cool projects  
+📚 Exploring DSA and open-source collaboration  
+🌐 I share coding progress and project work on [LinkedIn](https://www.linkedin.com/in/vansh-lama-4b3359238/)
 
 ---
 
-*“Code. Collaborate. Create. Conquer.”*
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vn_shhh) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vansh-lama-4b3359238/) 
+[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/vn_shhh) 
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vanshlama14@gmail.com) 
+
+---
+
+## 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
+![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+
+---
+
+## 📊 GitHub Stats:
+![Vansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=vansh-lama&show_icons=true&theme=radical)
